@@ -1,0 +1,14 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+Jenkinsfile
+README.md
+node_modules
+dist
+coverage
+.env
+.env.*
+npm-debug.log*
+.vscode
+.idea
